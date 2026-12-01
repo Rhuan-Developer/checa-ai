@@ -137,7 +137,7 @@
       level: 'easy',
       title: 'A mostra cancelada',
       format: { type: 'document', header: 'Turma 1º Ano', badge: 'Encaminhada' },
-      content: 'COMUNICADO Nº 058/2026 — Informamos que a Mostra de Cibersegurança CiberMissões 2026 está CANCELADA por motivo de manutenção na rede do campus. As atividades serão remarcadas em data a definir. Arinos, 27 de novembro de 2026. Marta Regina Fontoura, Coordenadora de Ensino.',
+      content: 'COMUNICADO Nº 058/2026 — Informamos que a Mostra de Cibersegurança CiberMissões 2026 está CANCELADA por motivo de manutenção na rede do campus. As atividades serão remarcadas em data a definir. Arinos, 1º de dezembro de 2026. Marta Regina Fontoura, Coordenadora de Ensino.',
       image: {
         kind: 'document',
         brand: { type: 'logo', src: 'assets/images/marcas/ifnmg-arinos.png', alt: 'Logo do IFNMG Campus Arinos' },
@@ -146,12 +146,12 @@
         number: 'COMUNICADO Nº 058/2026',
         body: 'Informamos que a Mostra de Cibersegurança CiberMissões 2026 está CANCELADA por motivo de manutenção na rede do campus. As atividades serão remarcadas em data a definir.',
         place: 'Arinos',
-        date: '27 de novembro de 2026',
+        date: '1º de dezembro de 2026',
         signature: { name: 'Marta Regina Fontoura', role: 'Coordenadora de Ensino' },
         alt: 'Comunicado nº 058/2026 do IFNMG Campus Arinos, com o logo da instituição, avisando o cancelamento da mostra CiberMissões 2026, assinado por Marta Regina Fontoura, Coordenadora de Ensino.'
       },
       tools: [
-        { label: 'Site oficial do campus', clue: 'Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". A lista de comunicados vai até o nº 057.' },
+        { label: 'Site oficial do campus', clue: 'Notícia publicada ontem: "CiberMissões 2026 acontece nesta terça". A lista de comunicados vai até o nº 057.' },
         { label: 'Ver onde você está', clue: 'Você está na mostra agora: as estações estão abertas e recebendo visitantes.' },
         { label: 'Analisar a imagem', clue: 'O logo é igual ao do site do campus. O nome de quem assina não consta no quadro de servidores do campus.' }
       ],

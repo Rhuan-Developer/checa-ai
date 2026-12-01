@@ -102,10 +102,10 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 **Publicação (texto do documento):**
 > Instituto Federal do Norte de Minas Gerais — Campus Arinos · Coordenação de Ensino
 > COMUNICADO Nº 058/2026 — Informamos que a Mostra de Cibersegurança CiberMissões 2026 está CANCELADA por motivo de manutenção na rede do campus. As atividades serão remarcadas em data a definir.
-> Arinos, 27 de novembro de 2026. Marta Regina Fontoura — Coordenadora de Ensino
+> Arinos, 1º de dezembro de 2026. Marta Regina Fontoura — Coordenadora de Ensino
 
 **Ferramentas:**
-- **Site oficial do campus** → Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". A lista de comunicados vai até o nº 057.
+- **Site oficial do campus** → Notícia publicada ontem: "CiberMissões 2026 acontece nesta terça". A lista de comunicados vai até o nº 057.
 - **Ver onde você está** → Você está na mostra agora: as estações estão abertas e recebendo visitantes.
 - **Analisar a imagem** → O logo é igual ao do site do campus. O nome de quem assina não consta no quadro de servidores do campus.
 

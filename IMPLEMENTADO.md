@@ -739,6 +739,27 @@ Resolvido nesta etapa: **6** (simulador). **A lista dos 9 problemas está fechad
 3. Telas de resultado das 9 missões (acerto e erro) em 390×844, 768×1024 e 1366×768: sem rolagem horizontal em 54 de 54; com 7 sinais em 1366 a coluna esquerda fica alta e a direita vazia embaixo do botão (layout de duas colunas existente)
 4. `tests.js` 164 ok; `verify.js` 270 ok (a checagem "exatamente 5 sinais" virou "4 ou mais"); zero gradiente, sombra e cor fora do `theme.css`
 
+## Ajuste de datas para a apresentação (v0.6.6)
+
+**Status:** ✅ v0.6.6 na `fix/datas-apresentacao`. A apresentação é na terça-feira, 1º de dezembro de 2026. Só texto em `js/missions-data.js` (e `MISSOES.md` sincronizado); visual, `scoring.js` e banco não mudaram.
+
+### O que mudou (F3, "A mostra cancelada")
+- Data do comunicado (documento): "27 de novembro de 2026" → "1º de dezembro de 2026"
+- Texto do documento para leitor de tela (`content`): mesma troca de data
+- Pista "Site oficial do campus": "CiberMissões 2026 acontece nesta quinta" → "...nesta terça"
+- O gabarito da F3 não cita dia nem data: não mudou
+
+### Varredura (js/, index.html, MISSOES.md, IMPLEMENTADO.md, PLANEJAMENTO.md)
+- "27 de novembro": só a F3 (data do documento e texto de leitor de tela) e o `MISSOES.md`; corrigidos
+- "nesta quinta" / "quinta": só a pista da F3; corrigida
+- Sem ocorrência no `IMPLEMENTADO.md` nem no `PLANEJAMENTO.md`
+- Mantidos de propósito: D1 "31 de novembro de 2026" (data impossível é o sinal da missão); S2 do simulador "30 de novembro de 2026" (segunda-feira, o dia anterior à apresentação); dias da semana genéricos ("segunda-feira" na F2, S2 e S3; "até sexta" na D2; "sábado" na S1); M3 "a partir de 1º de dezembro" (a lei vale a partir do dia da apresentação, coerente com a missão)
+
+### Roteiro de teste
+1. F3 aberta pela interface em 390×844: documento com "Arinos, 1º de dezembro de 2026."; pista com "nesta terça"; texto de leitor de tela sem a data antiga
+2. S2 do simulador renderizado pelo componente: mantém "30 de novembro de 2026"; nenhum texto do simulador cita "27 de novembro" nem "quinta"
+3. `tests.js` 164 ok; `verify.js` 270 ok; sem erro de console
+
 ## {{Nome da funcionalidade}} ({{Fase X — etapa Y}}, vX.Y.Z)
 
 **Status:** ✅ vX.Y.Z na `{{branch}}`. {{publicado no GitHub Pages? migration aplicada em que data?}} {{revisada pelo security-engineer?}}
