@@ -90,19 +90,20 @@
       content: 'URGENTE!!! A Escola Estadual Monte Verde vai SUSPENDER as aulas a semana que vem inteira. Avisa todo mundo, compartilha antes que apaguem!!!',
       image: null,
       tools: [
-        { label: 'Ir à fonte', clue: 'A mensagem não diz quem anunciou. Não há link, nome de diretor nem comunicado.' },
-        { label: 'Site oficial da escola', clue: 'Nenhum aviso publicado. O último comunicado é de 15 dias atrás, sobre a feira de ciências.' },
-        { label: 'Conferir a data', clue: '"Semana que vem" a partir de quando? A mensagem não tem data, e ninguém sabe quando foi escrita.' }
+        { label: 'Ver o histórico da mensagem', clue: 'A mensagem está marcada como "Encaminhada com frequência". O histórico mostra só quem a enviou ao grupo; o autor original não aparece.' },
+        { label: 'Site oficial da escola', clue: 'A lista de avisos termina num comunicado de 15 dias atrás, sobre a feira de ciências.' },
+        { label: 'Ver a data da mensagem', clue: 'O texto diz "a semana que vem". A mensagem não mostra o dia em que foi escrita.' }
       ],
       signals: [
-        { text: 'Pede para compartilhar com urgência ("antes que apaguem")', isSuspicious: true },
-        { text: 'Não informa quem fez o anúncio (sem fonte)', isSuspicious: true },
-        { text: 'Sem data: não dá para saber de qual semana fala', isSuspicious: true },
-        { text: 'Foi enviada no grupo da turma, então é confiável', isSuspicious: false },
-        { text: 'Está escrita em letras maiúsculas, então é oficial', isSuspicious: false }
+        { text: 'Foi enviada no grupo da turma', isSuspicious: false },
+        { text: 'Pede para compartilhar antes que "apaguem"', isSuspicious: true },
+        { text: 'Tem várias palavras em letras maiúsculas', isSuspicious: false },
+        { text: 'Não mostra quem fez o anúncio', isSuspicious: true },
+        { text: 'Cita o nome de uma escola', isSuspicious: false },
+        { text: 'Fala em "semana que vem" sem dizer a data', isSuspicious: true }
       ],
       verdict: 'unproven',
-      explanation: 'Ninguém confirmou nem desmentiu o anúncio. Não dá para dizer que é falso, mas também não há nenhuma prova de que seja verdade. Quando falta fonte e data, o certo é não repassar e esperar o canal oficial.',
+      explanation: 'Ninguém confirmou nem desmentiu o anúncio. Não dá para dizer que é falso, mas também não há prova de que seja verdade. Letras maiúsculas ou vir de um grupo conhecido não provam nada. Sem fonte e sem data, o certo é não repassar e esperar o canal oficial.',
       howToProtect: 'Na dúvida, não compartilhe. Procure o site ou o perfil oficial da escola, ou pergunte direto à secretaria.',
       reference: 'Boatos — "Tem cara de boato?", "Vá direto à fonte da notícia", "Ajude a combater os boatos".'
     },
@@ -114,19 +115,20 @@
       content: '⚠️ ATENÇÃO: a partir de segunda-feira o app de mensagens vai cobrar R$ 0,37 por mensagem enviada! Para continuar GRÁTIS, repasse este aviso para 10 contatos. Quem não repassar terá a conta apagada. Informação confirmada pelo dono do aplicativo!',
       image: null,
       tools: [
-        { label: 'Site oficial do aplicativo', clue: 'A página de novidades não fala em cobrança. A ajuda diz que o app é gratuito.' },
-        { label: 'Agência de checagem', clue: '"Checagem: FALSO. Essa corrente circula desde 2015 com pequenas mudanças no valor."' },
-        { label: 'Ler com atenção', clue: 'O texto diz que foi "confirmado pelo dono", mas não informa nome, link nem onde isso foi dito.' }
+        { label: 'Site oficial do aplicativo', clue: 'A página de novidades não cita cobrança por mensagem. A página de ajuda diz: "O aplicativo é gratuito."' },
+        { label: 'Agência de checagem', clue: '"Checagem: não é verdade. Essa corrente circula desde 2015, com pequenas mudanças no valor."' },
+        { label: 'Reler a mensagem', clue: 'A mensagem diz: "Informação confirmada pelo dono do aplicativo!". É a única menção a quem confirmou.' }
       ],
       signals: [
-        { text: 'Exige repassar para outras pessoas ("corrente")', isSuspicious: true },
-        { text: 'Faz ameaça ("terá a conta apagada")', isSuspicious: true },
-        { text: 'Cita uma autoridade sem mostrar onde ela disse isso', isSuspicious: true },
-        { text: 'Tem um valor exato (R$ 0,37), então deve ser real', isSuspicious: false },
-        { text: 'Usa emoji de alerta, então é um aviso oficial', isSuspicious: false }
+        { text: 'Exige repassar para 10 contatos', isSuspicious: true },
+        { text: 'Cita um valor em reais', isSuspicious: false },
+        { text: 'Ameaça apagar a conta de quem não repassar', isSuspicious: true },
+        { text: 'Diz que o dono confirmou, sem mostrar onde', isSuspicious: true },
+        { text: 'Começa com um emoji de alerta', isSuspicious: false },
+        { text: 'O site oficial do aplicativo não fala em cobrança', isSuspicious: true }
       ],
       verdict: 'false',
-      explanation: 'É uma corrente antiga. O site oficial não anuncia cobrança, e agências de checagem já classificaram a mensagem como falsa. Pedido de repasse com ameaça é sinal clássico de boato.',
+      explanation: 'É uma corrente antiga. O site oficial não anuncia cobrança, e agências de checagem já classificaram a mensagem como falsa. Repasse obrigatório com ameaça é padrão de corrente; valor em reais e emoji de alerta não provam nada.',
       howToProtect: 'Não repasse correntes. Confira no canal oficial do serviço e em uma agência de checagem antes de acreditar.',
       reference: 'Boatos — "O que são boatos?" (correntes), "Consulte agências de checagem".'
     },
@@ -149,19 +151,21 @@
         alt: 'Comunicado nº 058/2026 do IFNMG Campus Arinos, com o logo da instituição, avisando o cancelamento da mostra CiberMissões 2026, assinado por Marta Regina Fontoura, Coordenadora de Ensino.'
       },
       tools: [
-        { label: 'Site oficial do campus', clue: 'Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". Nenhum comunicado de cancelamento.' },
-        { label: 'Olhe ao redor', clue: 'Você está na mostra agora. Ela não foi cancelada.' },
-        { label: 'Analisar a imagem', clue: 'O logo é o verdadeiro, mas logotipo se copia da internet em segundos. O nome que assina não aparece no quadro de servidores do campus e o comunicado nº 058 não está no site.' }
+        { label: 'Site oficial do campus', clue: 'Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". A lista de comunicados vai até o nº 057.' },
+        { label: 'Ver onde você está', clue: 'Você está na mostra agora: as estações estão abertas e recebendo visitantes.' },
+        { label: 'Analisar a imagem', clue: 'O logo é igual ao do site do campus. O nome de quem assina não consta no quadro de servidores do campus.' }
       ],
       signals: [
-        { text: 'Nenhum aviso no site oficial do campus', isSuspicious: true },
-        { text: 'Assina alguém que não é servidor do campus', isSuspicious: true },
-        { text: 'Contradiz o que você está vendo agora', isSuspicious: true },
-        { text: 'Tem o logo oficial, então é verdadeiro', isSuspicious: false },
-        { text: 'Tem número de comunicado, então é oficial', isSuspicious: false }
+        { text: 'Tem o logo do campus', isSuspicious: false },
+        { text: 'O comunicado nº 058 não está na lista do site do campus', isSuspicious: true },
+        { text: 'Tem número de comunicado', isSuspicious: false },
+        { text: 'Quem assina não consta no quadro de servidores', isSuspicious: true },
+        { text: 'Escreve "CANCELADA" em letras maiúsculas', isSuspicious: false },
+        { text: 'Diz que a mostra foi cancelada, e ela está acontecendo agora', isSuspicious: true },
+        { text: 'Dá como motivo a manutenção na rede do campus', isSuspicious: false }
       ],
       verdict: 'false',
-      explanation: 'O logo é verdadeiro, mas qualquer um copia um logotipo. O site oficial não fala em cancelamento, quem assina não trabalha no campus e a mostra está acontecendo. É um comunicado falso.',
+      explanation: 'Logo e número de comunicado parecem oficiais, mas não provam nada: qualquer um copia um logotipo. O comunicado não está na lista do site, quem assina não consta entre os servidores e a mostra está acontecendo. É um comunicado falso.',
       howToProtect: 'Comunicado da escola se confere no site e nos canais oficiais do campus. Logotipo não é prova.',
       reference: 'Boatos — "Vá direto à fonte da notícia", "Observe os detalhes de imagens e vídeos".'
     },
@@ -181,15 +185,15 @@
       },
       tools: [
         { label: 'Buscar a imagem', clue: 'A mesma foto aparece em reportagens de 2008 sobre uma enchente em Cedar Rapids, nos Estados Unidos.' },
-        { label: 'Conferir a data', clue: 'O post é de hoje, às 10h12. A foto é de 2008.' },
+        { label: 'Conferir a data', clue: 'O post foi publicado hoje, às 10h12. As reportagens com a mesma foto são de 2008.' },
         { label: 'Defesa Civil de Nova Aurora (perfil oficial)', clue: '"Sem chuva forte nas últimas 24 horas. Nenhum ponto de alagamento registrado."' }
       ],
       signals: [
-        { text: 'A foto é antiga e de outro país', isSuspicious: true },
-        { text: 'Título alarmista ("AGORA!", "debaixo d\'água")', isSuspicious: true },
-        { text: 'O perfil não é um veículo de notícias nem um órgão oficial', isSuspicious: true },
-        { text: 'A foto foi montada em programa de edição', isSuspicious: false },
-        { text: 'Tem muitas curtidas, então é verdade', isSuspicious: false }
+        { text: 'A foto aparece em reportagens de 2008, de outro país', isSuspicious: true },
+        { text: 'Mostra uma rua alagada com carros', isSuspicious: false },
+        { text: 'Usa um emoji de susto', isSuspicious: false },
+        { text: 'A Defesa Civil local não registra alagamento hoje', isSuspicious: true },
+        { text: 'Cita a Avenida Central pelo nome', isSuspicious: false }
       ],
       verdict: 'misleading',
       explanation: 'A foto é verdadeira, a enchente aconteceu, mas em 2008 e nos Estados Unidos. Usar um conteúdo real com data ou local trocados também engana. Por isso não é "montagem": a imagem não foi editada, só tirada do contexto.',
@@ -204,19 +208,20 @@
       content: 'CIÊNCIA COMPROVA: celular na sala de aula derruba as notas dos alunos pela METADE! 📉 Leia a pesquisa completa →',
       image: null,
       tools: [
-        { label: 'Ler o original', clue: 'A pesquisa existe e foi feita por uma universidade. Ela acompanhou 120 alunos e concluiu que quem usava o celular para assuntos fora da aula tirou, em média, 6% menos nas provas.' },
+        { label: 'Ler o original', clue: 'A pesquisa foi feita por uma universidade, com 120 alunos. Resultado: quem usava o celular para assuntos fora da aula tirou, em média, 6% menos nas provas.' },
         { label: 'Conferir a data', clue: 'A pesquisa é de 2016. O post foi publicado esta semana.' },
         { label: 'Comparar com outras fontes', clue: 'Dois jornais conhecidos noticiaram a mesma pesquisa: "Uso do celular fora da aula tem relação com notas um pouco menores".' }
       ],
       signals: [
-        { text: 'A manchete exagera o resultado (6% virou "metade")', isSuspicious: true },
-        { text: 'Título sensacionalista em letras maiúsculas para atrair cliques', isSuspicious: true },
-        { text: 'Apresenta uma pesquisa antiga como novidade', isSuspicious: true },
-        { text: 'A pesquisa não existe', isSuspicious: false },
-        { text: 'Todo site com a palavra "ciência" é confiável', isSuspicious: false }
+        { text: 'Tem um link para a pesquisa completa', isSuspicious: false },
+        { text: 'Diz "pela METADE", e a pesquisa mediu 6% a menos', isSuspicious: true },
+        { text: 'Começa com palavras em letras maiúsculas', isSuspicious: false },
+        { text: 'Publica esta semana uma pesquisa de 2016', isSuspicious: true },
+        { text: 'Usa um emoji de gráfico', isSuspicious: false },
+        { text: 'Fala em "celular na sala", e a pesquisa trata de uso fora da aula', isSuspicious: true }
       ],
       verdict: 'misleading',
-      explanation: 'A pesquisa é real, mas a manchete distorce o resultado: a diferença foi de 6%, não de 50%, e o estudo é de 2016. Manchete caça-clique transforma um fato verdadeiro em informação enganosa.',
+      explanation: 'A pesquisa é real, mas a manchete distorce o resultado: a diferença foi de 6%, não de 50%, o estudo é de 2016 e trata de uso fora da aula. Link, maiúsculas e emoji não provam nada: o que vale é comparar com o original.',
       howToProtect: 'Não se guie só pelo título. Abra a fonte original, compare números e datas e veja como veículos confiáveis noticiaram o assunto.',
       reference: 'Boatos — "Não se deixe levar pelo título da notícia", "Cheque os fatos em mais de uma fonte".'
     },
@@ -228,18 +233,18 @@
       content: 'A partir de 1º de dezembro, quem colocar lixo na calçada fora do horário da coleta vai levar multa de R$ 150 em Nova Aurora. Saiu a lei! Avisem os vizinhos.',
       image: null,
       tools: [
-        { label: 'Ir à fonte', clue: 'A mensagem não traz link, mas cita uma lei. No site da Câmara Municipal de Nova Aurora está a Lei nº 2.341/2026, publicada em 3 de novembro.' },
-        { label: 'Conferir a data', clue: 'A lei vale a partir de 1º de dezembro de 2026. A data da mensagem bate com a lei.' },
+        { label: 'Procurar a lei', clue: 'No site da Câmara Municipal de Nova Aurora está a Lei nº 2.341/2026, publicada em 3 de novembro.' },
+        { label: 'Conferir a data', clue: 'A Lei nº 2.341/2026 vale a partir de 1º de dezembro de 2026, a mesma data citada na mensagem.' },
         { label: 'Comparar com outras fontes', clue: 'O jornal Diário da Aurora e o perfil oficial da Prefeitura explicam a mesma regra e o mesmo valor: R$ 150.' }
       ],
       signals: [
-        { text: 'Não traz o link da lei', isSuspicious: true },
-        { text: 'Não diz quem escreveu a mensagem', isSuspicious: true },
-        { text: 'Tem valor exato de multa, então é golpe', isSuspicious: false },
-        { text: 'Fala de multa, então é boato para assustar', isSuspicious: false }
+        { text: 'Cita uma multa de R$ 150', isSuspicious: false },
+        { text: 'Foi enviada sem o link da lei', isSuspicious: true },
+        { text: 'Diz que "saiu a lei"', isSuspicious: false },
+        { text: 'Não mostra quem escreveu a mensagem', isSuspicious: true }
       ],
       verdict: 'true',
-      explanation: 'A mensagem não tinha link, mas a lei existe: está no site da Câmara, foi publicada em 3 de novembro, e o jornal e a Prefeitura confirmam a regra e o valor. A checagem confirmou.',
+      explanation: 'A mensagem veio sem link e sem autor, mas a lei existe: está no site da Câmara, foi publicada em 3 de novembro, e o jornal e a Prefeitura confirmam a regra e o valor. Multa e valor na mensagem não provam nada: o que valeu foi a checagem.',
       howToProtect: 'Quando for repassar algo verdadeiro, mande junto o link da fonte oficial.',
       reference: 'Boatos — "Vá direto à fonte da notícia", "Cheque os fatos em mais de uma fonte".'
     },
@@ -261,19 +266,21 @@
         alt: 'Ofício da Prefeitura de Nova Aurora com brasão, número 487/2026, aviso de adiamento das provas finais, data 31 de novembro de 2026 e assinatura sem nome.'
       },
       tools: [
-        { label: 'Site oficial da Prefeitura', clue: 'A lista de ofícios de 2026 vai até o nº 312. O nº 487 não existe.' },
-        { label: 'Perfil oficial da Secretaria de Educação', clue: 'Post de ontem: "ATENÇÃO: circula um comunicado FALSO sobre adiamento das provas. O calendário está mantido."' },
-        { label: 'Analisar a imagem', clue: 'O brasão tem cores diferentes do brasão do site oficial. A data é 31 de novembro, um dia que não existe. A assinatura não traz o nome da secretária.' }
+        { label: 'Site oficial da Prefeitura', clue: 'A lista de ofícios de 2026 vai até o nº 312. Não há ofício nº 487.' },
+        { label: 'Perfil oficial da Secretaria de Educação', clue: 'Post de ontem: "ATENÇÃO: circula um comunicado que não foi emitido pela Secretaria sobre adiamento das provas. O calendário está mantido."' },
+        { label: 'Analisar a imagem', clue: 'O brasão tem cores diferentes das do brasão do site oficial. A data escrita é 31 de novembro. Na assinatura, aparece o cargo, sem o nome.' }
       ],
       signals: [
-        { text: 'Data impossível (novembro só tem 30 dias)', isSuspicious: true },
-        { text: 'Número de ofício que não aparece no site oficial', isSuspicious: true },
-        { text: 'Brasão diferente do oficial e assinatura sem nome', isSuspicious: true },
-        { text: 'Tem brasão e número de ofício, então é oficial', isSuspicious: false },
-        { text: 'Foi compartilhado por pais da escola, então é confiável', isSuspicious: false }
+        { text: 'Traz a data 31 de novembro, e novembro tem 30 dias', isSuspicious: true },
+        { text: 'Cita a reforma das escolas municipais', isSuspicious: false },
+        { text: 'O ofício nº 487 não está na lista do site da Prefeitura', isSuspicious: true },
+        { text: 'O brasão tem cores diferentes do brasão oficial', isSuspicious: true },
+        { text: 'Escreve "ADIADAS" em letras maiúsculas', isSuspicious: false },
+        { text: 'A assinatura traz o cargo, sem o nome', isSuspicious: true },
+        { text: 'Traz o nome da Secretaria de Educação no topo', isSuspicious: false }
       ],
       verdict: 'false',
-      explanation: 'A aparência oficial (brasão, número, assinatura) não prova nada. O documento tem erros (data impossível, número inexistente, brasão diferente) e a própria Secretaria desmentiu. É uma falsificação.',
+      explanation: 'A aparência oficial sozinha não prova nada. Aqui o documento traz data que não existe, número fora da lista do site e brasão diferente, e a própria Secretaria avisou que não o emitiu. É uma falsificação.',
       howToProtect: 'Documento "oficial" se confere no canal oficial: site e perfis verificados da instituição. Se ela desmentiu, ajude a avisar quem compartilhou.',
       reference: 'Boatos — "Vá direto à fonte da notícia", "Observe os detalhes de imagens e vídeos", "Oriente outras pessoas a não compartilharem boatos".'
     },
@@ -285,18 +292,20 @@
       content: 'Gente, a ponte do Rio Aurora na estrada pra Vila Serena tá INTERDITADA até sexta! Rachou a pilastra. Quem for viajar vai ter que dar a volta por Santa Luz. Passem pra frente!',
       image: null,
       tools: [
-        { label: 'Ir à fonte', clue: 'A mensagem não tem link, mas cita o local exato e um prazo ("até sexta").' },
+        { label: 'Reler a mensagem', clue: 'A mensagem cita a ponte do Rio Aurora, a estrada para a Vila Serena, o prazo "até sexta" e o desvio por Santa Luz.' },
         { label: 'Órgão oficial de estradas (site do DER Estadual, fictício)', clue: 'Aviso publicado ontem: "Ponte sobre o Rio Aurora (km 42) interditada para vistoria estrutural até sexta-feira. Desvio por Santa Luz."' },
         { label: 'Comparar com outras fontes', clue: 'A rádio local e o perfil oficial da Prefeitura repetem a informação, com a mesma data.' }
       ],
       signals: [
-        { text: 'Mensagem encaminhada sem link para a fonte', isSuspicious: true },
+        { text: 'Fala de uma pilastra rachada', isSuspicious: false },
+        { text: 'Foi encaminhada, sem link para a fonte', isSuspicious: true },
+        { text: 'Cita um prazo ("até sexta")', isSuspicious: false },
+        { text: 'Indica um desvio por Santa Luz', isSuspicious: false },
         { text: 'Pede para "passar pra frente"', isSuspicious: true },
-        { text: 'Fala de uma ponte, então só pode ser boato', isSuspicious: false },
-        { text: 'Fala em pilastra rachada, então é exagero para assustar', isSuspicious: false }
+        { text: 'Chegou num grupo de família', isSuspicious: false }
       ],
       verdict: 'true',
-      explanation: 'A mensagem tinha cara de boato (encaminhada, sem fonte, pedindo repasse), mas a checagem confirmou: o órgão oficial de estradas, a Prefeitura e a rádio publicaram a mesma informação. Desconfiar é o primeiro passo; o veredito vem depois de checar.',
+      explanation: 'A mensagem tinha pontos de atenção (encaminhada, sem link, pedindo repasse), mas a checagem confirmou: o órgão oficial de estradas, a Prefeitura e a rádio publicaram a mesma informação. Desconfiar é o primeiro passo; o veredito vem depois de checar.',
       howToProtect: 'Se for repassar algo verdadeiro, mande junto o link da fonte oficial. Assim quem recebe também consegue checar.',
       reference: 'Boatos — "Cheque os fatos em mais de uma fonte", "Informe-se com outras pessoas e meios de comunicação".'
     },
@@ -308,16 +317,16 @@
       content: 'Menina, minha prima que trabalha na prefeitura disse que a Escola Municipal Vale do Sol vai FECHAR no ano que vem! Os alunos vão ser mandados pra outras escolas. Já tá decidido!!',
       image: null,
       tools: [
-        { label: 'Ir à fonte', clue: 'A fonte é "minha prima que trabalha na prefeitura": sem nome, sem cargo, sem documento.' },
-        { label: 'Site oficial da Prefeitura', clue: 'Existe um "Estudo de reorganização da rede municipal de ensino" em andamento. Ele não cita nenhuma escola e não traz nenhuma decisão.' },
+        { label: 'Ver de onde veio', clue: 'A mensagem atribui a informação a "minha prima que trabalha na prefeitura".' },
+        { label: 'Site oficial da Prefeitura', clue: 'Há um "Estudo de reorganização da rede municipal de ensino" em andamento. O texto do estudo não cita escolas pelo nome e não traz decisões.' },
         { label: 'Comparar com outras fontes', clue: 'O Diário da Aurora noticiou: "Prefeitura estuda mudanças na rede escolar; nada foi decidido. Audiência pública em março."' }
       ],
       signals: [
-        { text: 'A fonte é uma pessoa sem nome ("minha prima")', isSuspicious: true },
-        { text: 'Diz "já tá decidido", mas o estudo não decidiu nada', isSuspicious: true },
-        { text: 'Nenhum documento cita a escola', isSuspicious: true },
-        { text: 'Existe um estudo, então é verdade', isSuspicious: false },
-        { text: 'A prefeitura não confirmou, então é mentira', isSuspicious: false }
+        { text: 'A informação vem de uma pessoa sem nome ("minha prima")', isSuspicious: true },
+        { text: 'Cita o nome de uma escola', isSuspicious: false },
+        { text: 'Diz "já tá decidido", e o estudo não traz decisão', isSuspicious: true },
+        { text: 'Chegou numa conversa particular', isSuspicious: false },
+        { text: 'O estudo da Prefeitura não cita a escola', isSuspicious: true }
       ],
       verdict: 'unproven',
       explanation: 'Existe um estudo, mas ele não cita a escola nem decidiu nada, e a audiência só acontece em março. Não dá para dizer que é verdade nem que é mentira: faltam provas. Também não é enganosa, porque não há um fato real distorcido, só uma suposição.',

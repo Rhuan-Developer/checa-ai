@@ -711,6 +711,34 @@ Resolvido nesta etapa: **6** (simulador). **A lista dos 9 problemas está fechad
 3. `verify.js` 270 ok; `tests.js` 164 ok, 0 falhas; verificação do simulador 124 ok
 4. `grep`: zero `gradient`, `box-shadow`, `text-shadow`, zero cor fora do `theme.css`; contraste conforme `docs/capturas/v0.6.0/contraste.md` (nenhuma falha)
 
+## Ajuste de conteúdo: pistas e sinais das 9 missões (v0.6.5)
+
+**Status:** ✅ v0.6.5 na `fix/missoes-pistas-sinais`. Só texto e dados das missões (`js/missions-data.js`, com `MISSOES.md` sincronizado). Visual, telas, `scoring.js`, `api.js`, banco e ranking não mudaram. Feito pelo `feature-developer`; revisado pelo usuário (tabelas antes/depois aprovadas) e fechado pela sessão principal.
+
+### O que mudou
+- **Pistas** (ferramentas que revelam texto ao tocar): reescritas só com o que se observa, em tom neutro: sem palavras de julgamento ("falso", "suspeito", "clássico de boato"), sem apontar o que falta e sem explicar a conclusão. Resultados de checagem (site oficial, agência, Defesa Civil, DER, Câmara) citam o que o órgão publicou. Nomes de ferramenta que entregavam a resposta foram trocados (ex.: F2 "Ler com atenção" → "Reler a mensagem"; F1 "Ir à fonte" → "Ver o histórico da mensagem")
+- **Iscas:** passaram a ser características reais e neutras da publicação, sem a justificativa errada embutida ("..., então é oficial"). Todas foram conferidas contra o texto, a imagem ou o documento de cada missão
+- **Sinais verdadeiros:** fatos concretos e verificáveis na publicação ou nas pistas
+- **Quantidade variada** (certos + iscas), diferente dentro de cada nível: F1 3+3, F2 4+2, F3 3+4 · M1 2+3, M2 3+3, M3 2+2 · D1 4+3, D2 2+4, D3 3+2 (só 3+3 repete, em níveis diferentes)
+- **Ordem** dos sinais intercalada (certo e isca) no dado; a UI continua embaralhando por partida
+- **Gabaritos** de F1, F2, F3, M2, M3, D1 e D2 no tom novo: uma característica neutra (maiúsculas, link, emoji, logo, número) não prova nada. M1 e D3 não mudaram
+
+### Arquivos
+- `js/missions-data.js` (única alteração de código/dados); `MISSOES.md` (sincronizado a partir dos dados por script: ferramentas, sinais e gabarito das 9 missões); `js/config.js`: `APP_VERSION` 0.6.5
+- Nenhum código dependia de "3 certos + 2 iscas": `scoring.js`, `mission.js` e `mission-result.js` usam as contagens reais. A soma dos pontos dos sinais continua 80 para qualquer quantidade; máximo 200 por missão e 600 na partida
+
+### Decisões
+- F3: a pista do site diz "A lista de comunicados vai até o nº 057" (fato equivalente ao antigo "o comunicado nº 058 não está no site") e a de "Ver onde você está" diz que as estações estão abertas e recebendo visitantes (aprovado pelo usuário)
+- D3: a pista do site mantém as ausências do estudo ("não cita escolas pelo nome e não traz decisões"), porque sustentam sinais certos (aprovado)
+- Citações que traziam "FALSO" viraram "não é verdade" (F2) e "não foi emitido pela Secretaria" (D1)
+- M1 ficou com 2 certos (os que nenhuma pista sustentava saíram) e M3 com 2+2, o mínimo permitido
+
+### Roteiro de teste
+1. Script de dados nas 9 missões: 2 a 4 certos e 2 a 4 iscas; todos os certos = 80 de sinais e 200 no total; certos + 1 isca = 60 e 180; só iscas = 0 de sinais; combinações distintas por nível; intercalado; nenhuma isca/pista com "então", "falso", "suspeit", "boato", "enganos"; `drawMatch` 300 sorteios válidos
+2. Partidas completas pela interface em 390×844 e 1366×768 forçando as 9 missões, cada uma pontuando 200 e fechando 600, sem erro de console; modo "certos + 1 isca" = 180 nas 9
+3. Telas de resultado das 9 missões (acerto e erro) em 390×844, 768×1024 e 1366×768: sem rolagem horizontal em 54 de 54; com 7 sinais em 1366 a coluna esquerda fica alta e a direita vazia embaixo do botão (layout de duas colunas existente)
+4. `tests.js` 164 ok; `verify.js` 270 ok (a checagem "exatamente 5 sinais" virou "4 ou mais"); zero gradiente, sombra e cor fora do `theme.css`
+
 ## {{Nome da funcionalidade}} ({{Fase X — etapa Y}}, vX.Y.Z)
 
 **Status:** ✅ vX.Y.Z na `{{branch}}`. {{publicado no GitHub Pages? migration aplicada em que data?}} {{revisada pelo security-engineer?}}
