@@ -45,20 +45,21 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > URGENTE!!! A Escola Estadual Monte Verde vai SUSPENDER as aulas a semana que vem inteira. Avisa todo mundo, compartilha antes que apaguem!!!
 
 **Ferramentas:**
-- **Ir à fonte** → A mensagem não diz quem anunciou. Não há link, nome de diretor nem comunicado.
-- **Site oficial da escola** → Nenhum aviso publicado. O último comunicado é de 15 dias atrás, sobre a feira de ciências.
-- **Conferir a data** → "Semana que vem" a partir de quando? A mensagem não tem data, e ninguém sabe quando foi escrita.
+- **Ver o histórico da mensagem** → A mensagem está marcada como "Encaminhada com frequência". O histórico mostra só quem a enviou ao grupo; o autor original não aparece.
+- **Site oficial da escola** → A lista de avisos termina num comunicado de 15 dias atrás, sobre a feira de ciências.
+- **Ver a data da mensagem** → O texto diz "a semana que vem". A mensagem não mostra o dia em que foi escrita.
 
 **O que é suspeito aqui?**
-- ✅ Pede para compartilhar com urgência ("antes que apaguem")
-- ✅ Não informa quem fez o anúncio (sem fonte)
-- ✅ Sem data: não dá para saber de qual semana fala
-- ❌ Foi enviada no grupo da turma, então é confiável
-- ❌ Está escrita em letras maiúsculas, então é oficial
+- ❌ Foi enviada no grupo da turma
+- ✅ Pede para compartilhar antes que "apaguem"
+- ❌ Tem várias palavras em letras maiúsculas
+- ✅ Não mostra quem fez o anúncio
+- ❌ Cita o nome de uma escola
+- ✅ Fala em "semana que vem" sem dizer a data
 
 **Veredito:** Sem provas suficientes
 
-**Gabarito comentado:** Ninguém confirmou nem desmentiu o anúncio. Não dá para dizer que é falso, mas também não há nenhuma prova de que seja verdade. Quando falta fonte e data, o certo é não repassar e esperar o canal oficial.
+**Gabarito comentado:** Ninguém confirmou nem desmentiu o anúncio. Não dá para dizer que é falso, mas também não há prova de que seja verdade. Letras maiúsculas ou vir de um grupo conhecido não provam nada. Sem fonte e sem data, o certo é não repassar e esperar o canal oficial.
 
 **Como se proteger:** Na dúvida, não compartilhe. Procure o site ou o perfil oficial da escola, ou pergunte direto à secretaria.
 
@@ -73,20 +74,21 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > ⚠️ ATENÇÃO: a partir de segunda-feira o app de mensagens vai cobrar R$ 0,37 por mensagem enviada! Para continuar GRÁTIS, repasse este aviso para 10 contatos. Quem não repassar terá a conta apagada. Informação confirmada pelo dono do aplicativo!
 
 **Ferramentas:**
-- **Site oficial do aplicativo** → A página de novidades não fala em cobrança. A ajuda diz que o app é gratuito.
-- **Agência de checagem** → "Checagem: FALSO. Essa corrente circula desde 2015 com pequenas mudanças no valor."
-- **Ler com atenção** → O texto diz que foi "confirmado pelo dono", mas não informa nome, link nem onde isso foi dito.
+- **Site oficial do aplicativo** → A página de novidades não cita cobrança por mensagem. A página de ajuda diz: "O aplicativo é gratuito."
+- **Agência de checagem** → "Checagem: não é verdade. Essa corrente circula desde 2015, com pequenas mudanças no valor."
+- **Reler a mensagem** → A mensagem diz: "Informação confirmada pelo dono do aplicativo!". É a única menção a quem confirmou.
 
 **O que é suspeito aqui?**
-- ✅ Exige repassar para outras pessoas ("corrente")
-- ✅ Faz ameaça ("terá a conta apagada")
-- ✅ Cita uma autoridade sem mostrar onde ela disse isso
-- ❌ Tem um valor exato (R$ 0,37), então deve ser real
-- ❌ Usa emoji de alerta, então é um aviso oficial
+- ✅ Exige repassar para 10 contatos
+- ❌ Cita um valor em reais
+- ✅ Ameaça apagar a conta de quem não repassar
+- ✅ Diz que o dono confirmou, sem mostrar onde
+- ❌ Começa com um emoji de alerta
+- ✅ O site oficial do aplicativo não fala em cobrança
 
 **Veredito:** Falsa
 
-**Gabarito comentado:** É uma corrente antiga. O site oficial não anuncia cobrança, e agências de checagem já classificaram a mensagem como falsa. Pedido de repasse com ameaça é sinal clássico de boato.
+**Gabarito comentado:** É uma corrente antiga. O site oficial não anuncia cobrança, e agências de checagem já classificaram a mensagem como falsa. Repasse obrigatório com ameaça é padrão de corrente; valor em reais e emoji de alerta não provam nada.
 
 **Como se proteger:** Não repasse correntes. Confira no canal oficial do serviço e em uma agência de checagem antes de acreditar.
 
@@ -103,20 +105,22 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > Arinos, 27 de novembro de 2026. Marta Regina Fontoura — Coordenadora de Ensino
 
 **Ferramentas:**
-- **Site oficial do campus** → Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". Nenhum comunicado de cancelamento.
-- **Olhe ao redor** → Você está na mostra agora. Ela não foi cancelada.
-- **Analisar a imagem** → O logo é o verdadeiro, mas logotipo se copia da internet em segundos. O nome que assina não aparece no quadro de servidores do campus e o comunicado nº 058 não está no site.
+- **Site oficial do campus** → Notícia publicada ontem: "CiberMissões 2026 acontece nesta quinta". A lista de comunicados vai até o nº 057.
+- **Ver onde você está** → Você está na mostra agora: as estações estão abertas e recebendo visitantes.
+- **Analisar a imagem** → O logo é igual ao do site do campus. O nome de quem assina não consta no quadro de servidores do campus.
 
 **O que é suspeito aqui?**
-- ✅ Nenhum aviso no site oficial do campus
-- ✅ Assina alguém que não é servidor do campus
-- ✅ Contradiz o que você está vendo agora
-- ❌ Tem o logo oficial, então é verdadeiro
-- ❌ Tem número de comunicado, então é oficial
+- ❌ Tem o logo do campus
+- ✅ O comunicado nº 058 não está na lista do site do campus
+- ❌ Tem número de comunicado
+- ✅ Quem assina não consta no quadro de servidores
+- ❌ Escreve "CANCELADA" em letras maiúsculas
+- ✅ Diz que a mostra foi cancelada, e ela está acontecendo agora
+- ❌ Dá como motivo a manutenção na rede do campus
 
 **Veredito:** Falsa
 
-**Gabarito comentado:** O logo é verdadeiro, mas qualquer um copia um logotipo. O site oficial não fala em cancelamento, quem assina não trabalha no campus e a mostra está acontecendo. É um comunicado falso.
+**Gabarito comentado:** Logo e número de comunicado parecem oficiais, mas não provam nada: qualquer um copia um logotipo. O comunicado não está na lista do site, quem assina não consta entre os servidores e a mostra está acontecendo. É um comunicado falso.
 
 **Como se proteger:** Comunicado da escola se confere no site e nos canais oficiais do campus. Logotipo não é prova.
 
@@ -131,20 +135,20 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > AGORA! Centro de Nova Aurora debaixo d'água 😱 Evitem a Avenida Central! Compartilhem pra todo mundo saber!
 
 **Ferramentas:**
-- **Buscar a imagem** → A mesma foto aparece em reportagens de 2008 sobre uma enchente em **Cedar Rapids**, nos Estados Unidos.
-- **Conferir a data** → O post é de hoje, às 10h12. A foto é de 2008.
+- **Buscar a imagem** → A mesma foto aparece em reportagens de 2008 sobre uma enchente em Cedar Rapids, nos Estados Unidos.
+- **Conferir a data** → O post foi publicado hoje, às 10h12. As reportagens com a mesma foto são de 2008.
 - **Defesa Civil de Nova Aurora (perfil oficial)** → "Sem chuva forte nas últimas 24 horas. Nenhum ponto de alagamento registrado."
 
 **O que é suspeito aqui?**
-- ✅ A foto é antiga e de outro país
-- ✅ Título alarmista ("AGORA!", "debaixo d'água")
-- ✅ O perfil não é um veículo de notícias nem um órgão oficial
-- ❌ A foto foi montada em programa de edição
-- ❌ Tem muitas curtidas, então é verdade
+- ✅ A foto aparece em reportagens de 2008, de outro país
+- ❌ Mostra uma rua alagada com carros
+- ❌ Usa um emoji de susto
+- ✅ A Defesa Civil local não registra alagamento hoje
+- ❌ Cita a Avenida Central pelo nome
 
 **Veredito:** Enganosa / fora de contexto
 
-**Gabarito comentado:** A foto é verdadeira, a enchente aconteceu, mas em 2008 e nos Estados Unidos. Usar um conteúdo real com data ou local trocados também engana. Por isso não é montagem: a imagem não foi editada, só tirada do contexto.
+**Gabarito comentado:** A foto é verdadeira, a enchente aconteceu, mas em 2008 e nos Estados Unidos. Usar um conteúdo real com data ou local trocados também engana. Por isso não é "montagem": a imagem não foi editada, só tirada do contexto.
 
 **Como se proteger:** Busque a imagem para achar a primeira publicação. Confira a data do fato e se o local bate. Para emergências, siga a Defesa Civil.
 
@@ -159,20 +163,21 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > CIÊNCIA COMPROVA: celular na sala de aula derruba as notas dos alunos pela METADE! 📉 Leia a pesquisa completa →
 
 **Ferramentas:**
-- **Ler o original** → A pesquisa existe e foi feita por uma universidade. Ela acompanhou 120 alunos e concluiu que quem usava o celular para assuntos fora da aula tirou, em média, **6% menos** nas provas.
+- **Ler o original** → A pesquisa foi feita por uma universidade, com 120 alunos. Resultado: quem usava o celular para assuntos fora da aula tirou, em média, 6% menos nas provas.
 - **Conferir a data** → A pesquisa é de 2016. O post foi publicado esta semana.
 - **Comparar com outras fontes** → Dois jornais conhecidos noticiaram a mesma pesquisa: "Uso do celular fora da aula tem relação com notas um pouco menores".
 
 **O que é suspeito aqui?**
-- ✅ A manchete exagera o resultado (6% virou "metade")
-- ✅ Título sensacionalista em letras maiúsculas para atrair cliques
-- ✅ Apresenta uma pesquisa antiga como novidade
-- ❌ A pesquisa não existe
-- ❌ Todo site com a palavra "ciência" é confiável
+- ❌ Tem um link para a pesquisa completa
+- ✅ Diz "pela METADE", e a pesquisa mediu 6% a menos
+- ❌ Começa com palavras em letras maiúsculas
+- ✅ Publica esta semana uma pesquisa de 2016
+- ❌ Usa um emoji de gráfico
+- ✅ Fala em "celular na sala", e a pesquisa trata de uso fora da aula
 
 **Veredito:** Enganosa / fora de contexto
 
-**Gabarito comentado:** A pesquisa é real, mas a manchete distorce o resultado: a diferença foi de 6%, não de 50%, e o estudo é de 2016. Manchete caça-clique transforma um fato verdadeiro em informação enganosa.
+**Gabarito comentado:** A pesquisa é real, mas a manchete distorce o resultado: a diferença foi de 6%, não de 50%, o estudo é de 2016 e trata de uso fora da aula. Link, maiúsculas e emoji não provam nada: o que vale é comparar com o original.
 
 **Como se proteger:** Não se guie só pelo título. Abra a fonte original, compare números e datas e veja como veículos confiáveis noticiaram o assunto.
 
@@ -187,19 +192,19 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > A partir de 1º de dezembro, quem colocar lixo na calçada fora do horário da coleta vai levar multa de R$ 150 em Nova Aurora. Saiu a lei! Avisem os vizinhos.
 
 **Ferramentas:**
-- **Ir à fonte** → A mensagem não traz link, mas cita uma lei. No site da Câmara Municipal de Nova Aurora está a Lei nº 2.341/2026, publicada em 3 de novembro.
-- **Conferir a data** → A lei vale a partir de 1º de dezembro de 2026. A data da mensagem bate com a lei.
+- **Procurar a lei** → No site da Câmara Municipal de Nova Aurora está a Lei nº 2.341/2026, publicada em 3 de novembro.
+- **Conferir a data** → A Lei nº 2.341/2026 vale a partir de 1º de dezembro de 2026, a mesma data citada na mensagem.
 - **Comparar com outras fontes** → O jornal Diário da Aurora e o perfil oficial da Prefeitura explicam a mesma regra e o mesmo valor: R$ 150.
 
 **O que é suspeito aqui?**
-- ✅ Não traz o link da lei
-- ✅ Não diz quem escreveu a mensagem
-- ❌ Tem valor exato de multa, então é golpe
-- ❌ Fala de multa, então é boato para assustar
+- ❌ Cita uma multa de R$ 150
+- ✅ Foi enviada sem o link da lei
+- ❌ Diz que "saiu a lei"
+- ✅ Não mostra quem escreveu a mensagem
 
 **Veredito:** Verdadeira
 
-**Gabarito comentado:** A mensagem não tinha link, mas a lei existe: está no site da Câmara, foi publicada em 3 de novembro, e o jornal e a Prefeitura confirmam a regra e o valor. A checagem confirmou.
+**Gabarito comentado:** A mensagem veio sem link e sem autor, mas a lei existe: está no site da Câmara, foi publicada em 3 de novembro, e o jornal e a Prefeitura confirmam a regra e o valor. Multa e valor na mensagem não provam nada: o que valeu foi a checagem.
 
 **Como se proteger:** Quando for repassar algo verdadeiro, mande junto o link da fonte oficial.
 
@@ -214,20 +219,22 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > OFÍCIO Nº 487/2026 — Comunicamos que, devido à reforma das escolas municipais, as provas finais estão ADIADAS para fevereiro de 2027. Nova Aurora, 31 de novembro de 2026. Secretária Municipal de Educação.
 
 **Ferramentas:**
-- **Site oficial da Prefeitura** → A lista de ofícios de 2026 vai até o nº 312. O nº 487 não existe.
-- **Perfil oficial da Secretaria de Educação** → Post de ontem: "ATENÇÃO: circula um comunicado FALSO sobre adiamento das provas. O calendário está mantido."
-- **Analisar a imagem** → O brasão tem cores diferentes do brasão do site oficial. A data é **31 de novembro**, um dia que não existe. A assinatura não traz o nome da secretária.
+- **Site oficial da Prefeitura** → A lista de ofícios de 2026 vai até o nº 312. Não há ofício nº 487.
+- **Perfil oficial da Secretaria de Educação** → Post de ontem: "ATENÇÃO: circula um comunicado que não foi emitido pela Secretaria sobre adiamento das provas. O calendário está mantido."
+- **Analisar a imagem** → O brasão tem cores diferentes das do brasão do site oficial. A data escrita é 31 de novembro. Na assinatura, aparece o cargo, sem o nome.
 
 **O que é suspeito aqui?**
-- ✅ Data impossível (novembro só tem 30 dias)
-- ✅ Número de ofício que não aparece no site oficial
-- ✅ Brasão diferente do oficial e assinatura sem nome
-- ❌ Tem brasão e número de ofício, então é oficial
-- ❌ Foi compartilhado por pais da escola, então é confiável
+- ✅ Traz a data 31 de novembro, e novembro tem 30 dias
+- ❌ Cita a reforma das escolas municipais
+- ✅ O ofício nº 487 não está na lista do site da Prefeitura
+- ✅ O brasão tem cores diferentes do brasão oficial
+- ❌ Escreve "ADIADAS" em letras maiúsculas
+- ✅ A assinatura traz o cargo, sem o nome
+- ❌ Traz o nome da Secretaria de Educação no topo
 
 **Veredito:** Falsa
 
-**Gabarito comentado:** A aparência oficial (brasão, número, assinatura) não prova nada. O documento tem erros (data impossível, número inexistente, brasão diferente) e a própria Secretaria desmentiu. É uma falsificação.
+**Gabarito comentado:** A aparência oficial sozinha não prova nada. Aqui o documento traz data que não existe, número fora da lista do site e brasão diferente, e a própria Secretaria avisou que não o emitiu. É uma falsificação.
 
 **Como se proteger:** Documento "oficial" se confere no canal oficial: site e perfis verificados da instituição. Se ela desmentiu, ajude a avisar quem compartilhou.
 
@@ -242,19 +249,21 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > Gente, a ponte do Rio Aurora na estrada pra Vila Serena tá INTERDITADA até sexta! Rachou a pilastra. Quem for viajar vai ter que dar a volta por Santa Luz. Passem pra frente!
 
 **Ferramentas:**
-- **Ir à fonte** → A mensagem não tem link, mas cita o local exato e um prazo ("até sexta").
+- **Reler a mensagem** → A mensagem cita a ponte do Rio Aurora, a estrada para a Vila Serena, o prazo "até sexta" e o desvio por Santa Luz.
 - **Órgão oficial de estradas (site do DER Estadual, fictício)** → Aviso publicado ontem: "Ponte sobre o Rio Aurora (km 42) interditada para vistoria estrutural até sexta-feira. Desvio por Santa Luz."
 - **Comparar com outras fontes** → A rádio local e o perfil oficial da Prefeitura repetem a informação, com a mesma data.
 
 **O que é suspeito aqui?**
-- ✅ Mensagem encaminhada sem link para a fonte
+- ❌ Fala de uma pilastra rachada
+- ✅ Foi encaminhada, sem link para a fonte
+- ❌ Cita um prazo ("até sexta")
+- ❌ Indica um desvio por Santa Luz
 - ✅ Pede para "passar pra frente"
-- ❌ Fala de uma ponte, então só pode ser boato
-- ❌ Fala em pilastra rachada, então é exagero para assustar
+- ❌ Chegou num grupo de família
 
 **Veredito:** Verdadeira
 
-**Gabarito comentado:** A mensagem tinha cara de boato (encaminhada, sem fonte, pedindo repasse), mas a checagem confirmou: o órgão oficial de estradas, a Prefeitura e a rádio publicaram a mesma informação. Desconfiar é o primeiro passo; o veredito vem depois de checar.
+**Gabarito comentado:** A mensagem tinha pontos de atenção (encaminhada, sem link, pedindo repasse), mas a checagem confirmou: o órgão oficial de estradas, a Prefeitura e a rádio publicaram a mesma informação. Desconfiar é o primeiro passo; o veredito vem depois de checar.
 
 **Como se proteger:** Se for repassar algo verdadeiro, mande junto o link da fonte oficial. Assim quem recebe também consegue checar.
 
@@ -269,16 +278,16 @@ Formato de cada missão: **publicação** (o que o visitante vê) → **ferramen
 > Menina, minha prima que trabalha na prefeitura disse que a Escola Municipal Vale do Sol vai FECHAR no ano que vem! Os alunos vão ser mandados pra outras escolas. Já tá decidido!!
 
 **Ferramentas:**
-- **Ir à fonte** → A fonte é "minha prima que trabalha na prefeitura": sem nome, sem cargo, sem documento.
-- **Site oficial da Prefeitura** → Existe um "Estudo de reorganização da rede municipal de ensino" em andamento. Ele não cita nenhuma escola e não traz nenhuma decisão.
+- **Ver de onde veio** → A mensagem atribui a informação a "minha prima que trabalha na prefeitura".
+- **Site oficial da Prefeitura** → Há um "Estudo de reorganização da rede municipal de ensino" em andamento. O texto do estudo não cita escolas pelo nome e não traz decisões.
 - **Comparar com outras fontes** → O Diário da Aurora noticiou: "Prefeitura estuda mudanças na rede escolar; nada foi decidido. Audiência pública em março."
 
 **O que é suspeito aqui?**
-- ✅ A fonte é uma pessoa sem nome ("minha prima")
-- ✅ Diz "já tá decidido", mas o estudo não decidiu nada
-- ✅ Nenhum documento cita a escola
-- ❌ Existe um estudo, então é verdade
-- ❌ A prefeitura não confirmou, então é mentira
+- ✅ A informação vem de uma pessoa sem nome ("minha prima")
+- ❌ Cita o nome de uma escola
+- ✅ Diz "já tá decidido", e o estudo não traz decisão
+- ❌ Chegou numa conversa particular
+- ✅ O estudo da Prefeitura não cita a escola
 
 **Veredito:** Sem provas suficientes
 
